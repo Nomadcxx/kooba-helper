@@ -12,9 +12,17 @@ NZBKing is back, so it's the main button. The release in the pictures is made up
 2. Open **[kooba-helper.user.js](https://raw.githubusercontent.com/Nomadcxx/kooba-helper/master/kooba-helper.user.js)** and press **Install**.
 3. Reload abook.link.
 
-Your script manager checks this repo for updates. It may ask you to approve the December 2026 update, because the script now runs on NZBKing and Easynews too.
-
 This replaces goobergoblin's Greasy Fork version. If you have Shrek's older copy, delete it in your script manager or you'll get two rows.
+
+## Already have kooba-helper?
+
+Your script manager updates it for you. Violentmonkey checks once a day and installs the new version without telling you. Tampermonkey may ask you to approve it, because the script now runs on NZBKing and Easynews too.
+
+To get it now:
+
+1. Open [the install link](https://raw.githubusercontent.com/Nomadcxx/kooba-helper/master/kooba-helper.user.js).
+2. Press the install button (Violentmonkey calls it **Confirm re-installation**). It replaces your old copy.
+3. Reload abook.link. **NZBKing** should be the big button on releases you've thanked.
 
 ## Get an NZB
 
