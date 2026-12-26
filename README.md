@@ -1,32 +1,68 @@
 # kooba-helper
 
-A userscript for [abook.link](https://abook.link). Once you've thanked a release, it adds a row under the search string:
+A userscript for [abook.link](https://abook.link). Thank a release and you get search links under its search string, plus a download button on NZBKing and Easynews.
 
-- **Find:** NZBIndex and Binsearch searches for that string. **NZBLNK** hands the title, search string and password to NZBDonkey or nzb-monkey-go in one click.
-- **Copy title** copies the thread title.
-- **NZBDonkey text** shows the title, search string and password together. Right click it and choose Get NZB file.
+![The kooba-helper links under a thanked release](docs/img/unlocked.png)
 
-![The kooba-helper row under a thanked release](docs/img/unlocked.png)
-
-The forum moved to new software in December 2026, and the older versions of this script stopped working. This one works with the new forum.
+NZBKing is back, so it's the main button. The release in the pictures is made up.
 
 ## Install
 
-1. Install Tampermonkey or Violentmonkey from your browser's add-on store.
-2. Open https://raw.githubusercontent.com/Nomadcxx/kooba-helper/master/kooba-helper.user.js and press **Install**.
+1. Install [Violentmonkey](https://violentmonkey.github.io/get-it/) or [Tampermonkey](https://www.tampermonkey.net/) in your browser.
+2. Open **[kooba-helper.user.js](https://raw.githubusercontent.com/Nomadcxx/kooba-helper/master/kooba-helper.user.js)** and press **Install**.
+3. Reload abook.link.
 
-Tampermonkey checks this repo for updates by itself. Installing this replaces goobergoblin's Greasy Fork version. If you still have Shrek's older copy, delete it from the Tampermonkey dashboard so you don't get two rows.
+Your script manager checks this repo for updates. It may ask you to approve the December 2026 update, because the script now runs on NZBKing and Easynews too.
+
+This replaces goobergoblin's Greasy Fork version. If you have Shrek's older copy, delete it in your script manager or you'll get two rows.
+
+## Get an NZB
+
+1. Press **Say thanks** on a release.
+2. Press **NZBKing** or **Easynews**. The search opens in a new tab with a small kooba-helper panel in the corner.
+3. Press **Download NZB**.
+
+![The kooba-helper panel on NZBKing](docs/img/panel.png)
+
+You get a file named after the release, with the password inside it for SABnzbd or NZBGet.
+
+| | Account | Sign in |
+|---|---|---|
+| **NZBKing** | Free | On NZBKing, or with the panel's **Sign in** button |
+| **Easynews** | Paid | Your browser asks for your Easynews login |
+| **NZBIndex**, **Binsearch** | None | Search links only, no panel |
+
+If one site doesn't have the release, try the next. Some releases are on Easynews and not NZBKing, and the other way round.
+
+## The other buttons
+
+- **Copy title** copies the thread title.
+- **Open NZBLNK** hands the title, search string and password to NZBDonkey or nzb-monkey-go.
+- **NZBDonkey text** opens a box with all three. Right click the text and choose **Get NZB file**. The box stays open next time if you leave it open.
+
+## Something not working?
+
+- **No links under the search string:** thank the release first, then check your script manager has kooba-helper switched on. Some old posts paste the search string in a text table, and the script can't read those.
+- **No panel on NZBKing or Easynews:** open the site from the link in the post. If you search there yourself, you won't see a panel.
+- **NZBKing's Sign in button does nothing:** their cookie notice can cover it on a small screen. Answer the notice first.
+- **NZBKing won't give you the NZB:** sign in again. NZBKing deletes accounts after 30 days without use.
+
+Still stuck? Post in the [kooba-helper thread](https://abook.link/d/43249).
 
 ## Bookmarklet
 
-If you'd rather not run a script manager, drag the link on [the bookmarklet page](https://nomadcxx.github.io/kooba-helper/bookmarklet.html) to your bookmarks bar and click it on abook.link. It runs the same code, but you have to click it again each time you reload the page.
+No script manager? Drag the link on [the bookmarklet page](https://nomadcxx.github.io/kooba-helper/bookmarklet.html) to your bookmarks bar and click it on abook.link. You get the links under the post, without the download panel. Click it again after each reload.
 
-## Not part of the forum
+## Privacy
 
-The forum never links to indexers. This script adds those links in your own browser, and you choose to install it. Problems or ideas go in the [kooba-helper thread](https://abook.link/d/43249).
+You sign in on NZBKing and Easynews themselves, and kooba-helper doesn't read or store your login. It passes the title and password between your own tabs. The indexers get the search string.
+
+The forum doesn't link to indexers. This script adds the links in your browser, and you choose to install it.
 
 ## Credits
 
 - Shrek, rhymesagainsthumanity and pushr wrote the original. pushr made the first Chrome extension. Shrek's BTC: 1ANyHwihu9dL2CZ9LUZ48FdYTzyz8CCCFf
 - goobergoblin reworked the password detection in 2025 and kept it on Greasy Fork.
-- I (nomadx) ported it to the new forum.
+- I (nomadx) ported it to the new forum and added the download panel.
+
+MIT licence.
